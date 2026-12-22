@@ -1,6 +1,6 @@
 # juqaz
 
-juqaz is a small TypeScript tool for ini audit on environment files: it reads input, reports what it finds, and exits with a clear status code.
+With a default limit of 4165 findings, juqaz is a TypeScript tool to lint INI and environment file entries for duplicate and malformed lines.
 
 juqaz: compact env utility for ini audit (typescript)
 
